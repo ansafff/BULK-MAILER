@@ -25,9 +25,9 @@ and sign in with that 16-character password.
 Microsoft 365: sign in with your normal password (app password if MFA is enforced).
 
 
-Excel format
-# A (Name)	B (Email)
-# ansafff	ansafff@example.com
+Excel format: 
+ A (Name)          	B (Email)
+ ansafff          	ansafff@example.com
 Set the column numbers and first data row in the UI. Invalid and duplicate
 rows are skipped automatically.
 

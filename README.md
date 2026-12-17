@@ -26,7 +26,9 @@ Microsoft 365: sign in with your normal password (app password if MFA is enforce
 
 
 Excel format: 
+
  A (Name)          	B (Email)
+ 
  ansafff          	ansafff@example.com
 Set the column numbers and first data row in the UI. Invalid and duplicate
 rows are skipped automatically.

@@ -15,7 +15,9 @@ Features
 
 
 Setup
-pip install -r requirements.txtpython app.py# open http://127.0.0.1:5000
+pip install -r requirements.txt
+python app.py
+# open http://127.0.0.1:5000
 Gmail: enable 2-Step Verification, then create an App Password at
 myaccount.google.com/apppasswords
 and sign in with that 16-character password.
